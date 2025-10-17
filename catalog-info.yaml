@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cloud-build-test-1760727464
+  annotations:
+    github.com/project-slug: sf34gsd/cloud-build-test-1760727464
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
